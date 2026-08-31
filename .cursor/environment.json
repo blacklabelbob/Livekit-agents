@@ -1,0 +1,11 @@
+{
+  "name": "LiveKit Agents",
+  "install": "bash ./.cursor/install.sh",
+  "terminals": [
+    {
+      "name": "livekit-server",
+      "command": "livekit-server --dev --bind 0.0.0.0"
+    }
+  ],
+  "ports": [7880]
+}
